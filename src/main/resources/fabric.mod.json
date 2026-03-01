@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "manypotionsw",
+  "version": "${version}",
+  "name": "ManyPotionsW",
+  "description": "Mod That adds Stuff to brew",
+  "authors": [],
+  "contact": {},
+  "license": "All-Rights-Reserved",
+  "icon": "assets/manypotions/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "client": [
+      "kubus_xX.tutorialmod.AlcoholModClient"
+    ],
+    "main": [
+      "kubus_xX.tutorialmod.AlcoholMod"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=${loader_version}",
+    "fabric-api": "*",
+    "minecraft": "${minecraft_version}"
+  }
+}
